@@ -1,0 +1,10 @@
+{
+  "interval_spec": {
+    "context": "physics",
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 3.0,
+    "local_fraction": 1.0
+  },
+  "interval_seed": 2066083400
+}
