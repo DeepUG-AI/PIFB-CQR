@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Predicting ultra-high-performance concrete compressive strength and quantifying prediction uncertainty.</strong></p>
 
-<p align="center"><img src="showcase/badges-en.png" width="631" alt="UHPC · 28-day strength · Expert fusion"></p>
+<p align="center"><img src="showcase/badges-en.png" width="680" alt="UHPC · compressive strength · Expert fusion"></p>
 
 <p align="center"><a href="reel/fusion-en.gif"><img src="reel/fusion-en.gif" width="100%" alt="Three expert estimates combine to predict 140.84 MPa"></a></p>
 
@@ -14,7 +14,7 @@
 
 <p align="center"><a href="showcase/Fig01.png"><picture><source media="(prefers-reduced-motion: reduce)" srcset="showcase/Fig01.png"><img src="focus/engineering.webp" width="96%" alt="Engineering context for UHPC strength prediction."></picture></a><br><img src="plates/specimens.png" width="29" alt=""> <em>Engineering context for UHPC strength prediction.</em></p>
 
-<p><img src="plates/note-robot.png" width="21" alt=""> An engineer choosing a trial mixture must weigh changes in binder composition, fibre dosage and curing conditions before casting a specimen. PIFB-CQR estimates 28-day compressive strength and the uncertainty around that estimate to help prioritise mixtures for testing.</p>
+<p><img src="plates/note-robot.png" width="21" alt=""> An engineer choosing a trial mixture must weigh changes in binder composition, fibre dosage and curing conditions before casting a specimen. PIFB-CQR estimates compressive strength and the uncertainty around that estimate to help prioritise mixtures for testing.</p>
 
 <p align="center"><a href="showcase/Fig02.png"><img src="plates/fig02.webp" width="96%" alt="Distributions of the mixture, test and strength variables."></a><br><img src="plates/specimens.png" width="29" alt=""> <em>Distributions of the mixture, test and strength variables.</em></p>
 
@@ -60,7 +60,7 @@ In the recorded **140 ± 5 MPa** screening example, 45 of 48 candidates met the 
 | Historical evaluation | 408 | Published studies cited in the last column of the workbook |
 | Strength assessment with the frozen predictor | 394 | Experimental data supplied by the research team |
 
-The 1,360 literature records cover 131 publications. Dataset preparation drew on the [UHPC compilation by Malik et al., V2](https://doi.org/10.17632/czb7ww5pkz.2). We used the team's 394 experimental records for an exploratory evaluation of the frozen predictor.
+The 1,360 literature records cover 131 publications. Dataset preparation drew on the [UHPC compilation by Malik et al., V2](https://doi.org/10.17632/czb7ww5pkz.2). The primary database retains the archived strengths, including some measured at the end of heat curing. The 394 additional team records provide measured 28-day compressive strengths for an exploratory evaluation of the frozen predictor.
 
 ## <img src="showcase/section-robot.png" width="32" alt=""> <img src="lettering/en-6.png" width="376" alt="Reproduce the historical results">
 
@@ -75,7 +75,7 @@ This command uses the archived out-of-fold and historical centers, refits the qu
 
 ## <img src="showcase/section-robot.png" width="32" alt=""> <img src="lettering/en-7.png" width="315" alt="Point-model release scope">
 
-During peer review, this release provides the feature transformations, expert definitions, fusion and calibration algorithms, study data and archived predictions. The fitted SAGE coefficients, fusion coefficients and TabPFN/TabICL checkpoints are omitted from the current source release. Prediction of new mixtures with the study configuration requires those assets. The historical evaluation above runs with the public files.
+This repository provides the PIFB-CQR source code, study data and a script for reproducing historical results.
 
 ## <img src="showcase/section-robot.png" width="32" alt=""> <img src="lettering/en-8.png" width="313" alt="Implementation and reuse">
 

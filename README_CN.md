@@ -4,7 +4,7 @@
 
 <p align="center"><strong>预测超高性能混凝土抗压强度，并量化预测不确定性。</strong></p>
 
-<p align="center"><img src="showcase/badges-zh.png" width="443" alt="UHPC · 28 天抗压强度 · 专家融合"></p>
+<p align="center"><img src="showcase/badges-zh.png" width="410" alt="UHPC · 抗压强度 · 专家融合"></p>
 
 <p align="center"><a href="reel/fusion-zh.gif"><img src="reel/fusion-zh.gif" width="100%" alt="三个专家的强度估计融合为 140.84 MPa"></a></p>
 
@@ -14,7 +14,7 @@
 
 <p align="center"><a href="showcase/Fig01.png"><picture><source media="(prefers-reduced-motion: reduce)" srcset="showcase/Fig01.png"><img src="focus/engineering.webp" width="96%" alt="UHPC 抗压强度预测的工程背景。"></picture></a><br><img src="plates/specimens.png" width="29" alt=""> <em>UHPC 抗压强度预测的工程背景。</em></p>
 
-<p><img src="plates/note-robot.png" width="21" alt=""> 选择试配方案时，胶凝材料组成、纤维掺量和养护条件往往同时变化。PIFB-CQR 估计 28 天抗压强度及其预测区间，帮助工程人员判断哪些方案值得优先制样试验。</p>
+<p><img src="plates/note-robot.png" width="21" alt=""> 选择试配方案时，胶凝材料组成、纤维掺量和养护条件往往同时变化。PIFB-CQR 估计 抗压强度及其预测区间，帮助工程人员判断哪些方案值得优先制样试验。</p>
 
 <p align="center"><a href="showcase/Fig02.png"><img src="plates/fig02.webp" width="96%" alt="配合比、试验条件与抗压强度的分布。"></a><br><img src="plates/specimens.png" width="29" alt=""> <em>配合比、试验条件与抗压强度的分布。</em></p>
 
@@ -60,7 +60,7 @@ PIFB-CQR 的核心是强度点预测及其不确定性估计。离线平台进�
 | 历史评估 | 408 | 公开文献，逐条引文见工作簿末列 |
 | 已训练模型的强度预测评估 | 394 | 本团队提供的试验数据 |
 
-1,360 条文献记录共涉及 131 篇论文，数据集构建参考了 [Malik 等人的公开汇编 V2](https://doi.org/10.17632/czb7ww5pkz.2)。本研究用 394 组团队试验数据对冻结模型进行了探索性评估。
+1,360 条文献记录共涉及 131 篇论文，数据集构建参考了 [Malik 等人的公开汇编 V2](https://doi.org/10.17632/czb7ww5pkz.2)。主库保留文献汇编的归档强度，其中部分记录为热养护结束时的实测值。另有 394 条团队试验记录，以 28 天实测抗压强度对冻结预测模型进行探索性评估。
 
 ## <img src="showcase/section-robot.png" width="32" alt=""> <img src="lettering/zh-6.png" width="131" alt="复核与预测">
 
@@ -73,7 +73,7 @@ python reproduce.py
 
 程序读取冻结的点预测中心，重新拟合区间模型，逐项核对上下界，输出覆盖率、宽度与区间评分，并依据完整模型的逐条预测，重算 394 条记录上的 RMSE 与 MAE。[四模型比较表](assessment_metrics.csv)列出了完整模型和三个专家的汇总指标。
 
-审稿期间公开特征转换、专家建模、融合与校准的实现，以及研究数据和逐条预测结果。当前版本暂缓提供拟合后的 SAGE 回归系数、融合系数及 TabPFN、TabICL 检查点。用论文部署配置预测新配合比需另备这些文件。上述历史结果可直接用公开文件复核。
+本仓库公开 PIFB-CQR 的算法源码、研究数据及历史结果复核脚本。
 
 ## <img src="showcase/section-robot.png" width="32" alt=""> <img src="lettering/zh-7.png" width="131" alt="实现与许可">
 
